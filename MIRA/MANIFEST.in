@@ -1,0 +1,4 @@
+include .env.example
+recursive-include requirements *.txt
+recursive-include tests *.py
+recursive-include integrations *.py *.md

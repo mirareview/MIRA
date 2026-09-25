@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "t2m-agent"
+version = "1.0.0"
+description = "MIRA: budgeted text-to-music prompt optimization"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["openai==2.38.0", "python-dotenv==1.2.2", "requests==2.34.2"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10", "scipy==1.17.1"]
+
+[project.scripts]
+t2m-benchmark = "t2m_agent.experiments.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["t2m_agent*", "scripts*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

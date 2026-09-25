@@ -1,0 +1,6 @@
+# Install in isolated runtime/yue2/.venv, NOT the evaluator environment.
+yue2-infer==0.1.5
+torch==2.10.0
+transformers==4.57.6
+huggingface-hub==0.36.2
+requests==2.34.2
