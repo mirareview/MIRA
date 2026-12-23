@@ -14,8 +14,6 @@
   <a href="https://arxiv.org/abs/2610.10355"><img alt="arXiv" src="assets/arxiv.svg" width="82" height="34"></a>
 </p>
 
-**MIRA** refines prompts for black-box text-to-music generators by listening for individual musical requirements in the audio they produce.
-
 ## Listen to the difference
 
 Each pair uses the same request and ACE-Step v1.5 Turbo. In the piano ballad, listen for the rasp in the singer’s voice. In the techno track, focus on the kick drums.
