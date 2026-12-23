@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 252" width="1200" height="252" role="img" aria-labelledby="t">
+<title id="t">MIRA · Musical Intent Refinement Agent · ICLR 2027</title>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="0.3"><stop stop-color="#102e29"/><stop offset=".64" stop-color="#18463e"/><stop offset="1" stop-color="#102f2d"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#a2dcac" stop-opacity="0"/><stop offset=".32" stop-color="#8edbad"/><stop offset=".69" stop-color="#d0edba"/><stop offset="1" stop-color="#71c5b9"/></linearGradient>
+<clipPath id="edge"><rect width="1200" height="252" rx="21"/></clipPath>
+</defs><g clip-path="url(#edge)">
+<rect width="1200" height="252" fill="url(#bg)"/>
+<g fill="none" stroke="#bcefd5" stroke-width="1" opacity=".14">
+<path d="M 475 96 H 1200"/>
+<path d="M 475 111 H 1200"/>
+<path d="M 475 126 H 1200"/>
+<path d="M 475 141 H 1200"/>
+<path d="M 475 156 H 1200"/>
+</g>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.44" d="M 407 128 C 557 140.0 593 94.0 690 127.0 S 792 292.0 909 135.0 S 1041 3.0 1218 143.0"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.46" d="M 407 128 C 557 138.7 593 98.4 690 127.9 S 792 278.1 909 132.2 S 1041 15.9 1218 139.7"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.47" d="M 407 128 C 557 137.3 593 102.9 690 128.8 S 792 264.3 909 129.4 S 1041 28.8 1218 136.3"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.49" d="M 407 128 C 557 136.0 593 107.3 690 129.7 S 792 250.4 909 126.6 S 1041 41.7 1218 133.0"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.50" d="M 407 128 C 557 134.7 593 111.8 690 130.6 S 792 236.6 909 123.7 S 1041 54.6 1218 129.7"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.52" d="M 407 128 C 557 133.3 593 116.2 690 131.4 S 792 222.7 909 120.9 S 1041 67.4 1218 126.3"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.54" d="M 407 128 C 557 132.0 593 120.7 690 132.3 S 792 208.9 909 118.1 S 1041 80.3 1218 123.0"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.55" d="M 407 128 C 557 130.7 593 125.1 690 133.2 S 792 195.0 909 115.3 S 1041 93.2 1218 119.7"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.57" d="M 407 128 C 557 129.3 593 129.6 690 134.1 S 792 181.2 909 112.5 S 1041 106.1 1218 116.3"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.58" d="M 407 128 C 557 128.0 593 134.0 690 135.0 S 792 167.3 909 109.7 S 1041 119.0 1218 113.0"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.60" d="M 407 128 C 557 126.7 593 138.4 690 135.9 S 792 153.5 909 106.9 S 1041 131.9 1218 109.7"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.62" d="M 407 128 C 557 125.3 593 142.9 690 136.8 S 792 139.6 909 104.0 S 1041 144.8 1218 106.3"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.63" d="M 407 128 C 557 124.0 593 147.3 690 137.7 S 792 125.8 909 101.2 S 1041 157.7 1218 103.0"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.65" d="M 407 128 C 557 122.7 593 151.8 690 138.6 S 792 111.9 909 98.4 S 1041 170.6 1218 99.7"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.66" d="M 407 128 C 557 121.3 593 156.2 690 139.4 S 792 98.1 909 95.6 S 1041 183.4 1218 96.3"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.68" d="M 407 128 C 557 120.0 593 160.7 690 140.3 S 792 84.2 909 92.8 S 1041 196.3 1218 93.0"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.69" d="M 407 128 C 557 118.7 593 165.1 690 141.2 S 792 70.4 909 90.0 S 1041 209.2 1218 89.7"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.71" d="M 407 128 C 557 117.3 593 169.6 690 142.1 S 792 56.5 909 87.1 S 1041 222.1 1218 86.3"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.73" d="M 407 128 C 557 116.0 593 174.0 690 143.0 S 792 42.7 909 84.3 S 1041 235.0 1218 83.0"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.74" d="M 407 128 C 557 114.7 593 178.4 690 143.9 S 792 28.8 909 81.5 S 1041 247.9 1218 79.7"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.76" d="M 407 128 C 557 113.3 593 182.9 690 144.8 S 792 15.0 909 78.7 S 1041 260.8 1218 76.3"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.77" d="M 407 128 C 557 112.0 593 187.3 690 145.7 S 792 1.1 909 75.9 S 1041 273.7 1218 73.0"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.79" d="M 407 128 C 557 110.7 593 191.8 690 146.6 S 792 -12.7 909 73.1 S 1041 286.6 1218 69.7"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.81" d="M 407 128 C 557 109.3 593 196.2 690 147.4 S 792 -26.6 909 70.3 S 1041 299.4 1218 66.3"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.82" d="M 407 128 C 557 108.0 593 200.7 690 148.3 S 792 -40.4 909 67.4 S 1041 312.3 1218 63.0"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.84" d="M 407 128 C 557 106.7 593 205.1 690 149.2 S 792 -54.3 909 64.6 S 1041 325.2 1218 59.7"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.85" d="M 407 128 C 557 105.3 593 209.6 690 150.1 S 792 -68.1 909 61.8 S 1041 338.1 1218 56.3"/>
+<path fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.87" d="M 407 128 C 557 104.0 593 214.0 690 151.0 S 792 -82.0 909 59.0 S 1041 351.0 1218 53.0"/>
+<g fill="none" stroke="#f9d499" stroke-width="2.2">
+<path d="M480 129 C649 141 693 68 790 96 S936 222 1035 140 S1141 43 1216 96" opacity=".85"/></g>
+<circle cx="790" cy="96" r="12" stroke="#ffe5b1" stroke-width="1.1" fill="#154137"/><circle cx="790" cy="96" r="5.4" fill="#ffe2a4"/>
+<circle cx="1035" cy="140" r="12" stroke="#ffe5b1" stroke-width="1.1" fill="#154137"/><circle cx="1035" cy="140" r="5.4" fill="#ffe2a4"/>
+<g fill="#fbfaed"><text x="59" y="160" font-size="126" letter-spacing="6" font-family="Georgia,Times New Roman,serif">MIRA</text>
+<text x="66" y="207" font-size="25" letter-spacing="0.15" font-family="Helvetica,Arial,sans-serif">Musical Intent Refinement Agent</text>
+<text x="67" y="54" fill="#f8d597" font-size="19" font-weight="bold" letter-spacing="4" font-family="Helvetica,Arial,sans-serif">ICLR 2027</text></g></g></svg>
