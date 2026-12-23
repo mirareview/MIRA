@@ -5,10 +5,22 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "t2m-agent"
 version = "1.0.0"
-description = "MIRA: budgeted text-to-music prompt optimization"
+description = "MIRA: A Musical Intent Refinement Agent for Aligning Text-to-Music Generation with User Intent"
+authors = [
+    {name = "Zekai Liu"},
+    {name = "Zhilin Wang"},
+    {name = "Xuzheng He"},
+    {name = "Yu Cheng"},
+    {name = "Yang Yang"},
+]
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = ["openai==2.38.0", "python-dotenv==1.2.2", "requests==2.34.2"]
+
+[project.urls]
+Homepage = "https://mirareview.github.io/"
+Repository = "https://github.com/mirareview/MIRA"
+Paper = "https://mirareview.github.io/resources/paper.pdf"
 
 [project.optional-dependencies]
 test = ["pytest>=8,<10", "scipy==1.17.1"]

@@ -1,6 +1,10 @@
 # MIRA
 
-Code for **MIRA: A Musical Intent Refinement Agent for Intent-Aligned Text-to-Music Generation**.
+Code for **MIRA: A Musical Intent Refinement Agent for Aligning Text-to-Music Generation with User Intent** (ICLR 2027).
+
+Zekai Liu, Zhilin Wang, Xuzheng He, Yu Cheng, Yang Yang
+
+[Project page](https://mirareview.github.io/) · [Paper](https://mirareview.github.io/resources/paper.pdf) · [arXiv](https://arxiv.org/abs/2610.10355) · [MuRA-Bench (JSONL)](https://mirareview.github.io/data/benchmark.jsonl)
 
 MIRA constructs an online rubric from a request and admitted tool evidence, evaluates generated audio with MusicFlamingo, and searches complete prompt revisions within a candidate budget. Branch-specific memory records parent–child changes and contrasts between candidates at the same tree depth. Final selection uses the highest mean rubric satisfaction, with pass rate, lower-tail satisfaction, minimum score, and generation order as tie-breakers.
 
@@ -31,10 +35,10 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 pip install -e '.[test]'
 pip install -r requirements/evaluation.txt
-cp .env.example .env
+touch .env
 ```
 
-Fill in `MOONSHOT_API_KEY` from the [Moonshot API platform](https://platform.moonshot.ai), the MusicFlamingo model path and the selected generator endpoint. The default endpoint is `https://api.moonshot.ai/v1` and the model ID is `kimi-k2.6`. Kimi 2.6 is invoked with temperature 0.6 and thinking disabled. Use separate Python environments for generation services whose Torch/Transformers requirements differ from MusicFlamingo.
+In your local `.env`, set `MOONSHOT_API_KEY` from the [Moonshot API platform](https://platform.moonshot.ai), the `MUSICFLAMINGO_LOCAL_DIR` model path and the selected generator endpoint. The default endpoint is `https://api.moonshot.ai/v1` and the model ID is `kimi-k2.6`. Kimi 2.6 is invoked with temperature 0.6 and thinking disabled. Use separate Python environments for generation services whose Torch/Transformers requirements differ from MusicFlamingo.
 
 - ACE-Step: start its API and set `ACESTEP_BASE_URL`.
 - SongGeneration2: follow [the service instructions](integrations/songgen2/README.md).
@@ -61,7 +65,7 @@ Supported refinement backends: `acestep`, `songgen2`, `yue2`. MIRA is the defaul
 
 Generation input is JSONL with `id`, `prompt`, `is_instrumental`, and optional `lyrics` and `generation_seed`. Supply fixed lyrics for vocal requests. The same lyrics are preserved across candidate revisions. SongGeneration2 uses its native stochastic API; YuE2 and ACE-Step use controlled seeds where supported.
 
-Benchmark JSONL contains the matching `id`, `prompt`, `is_instrumental`, `groundtruth`, `base_groundtruth`, `reference_groundtruth`, and `dimensions`. The seven dimension keys are `style`, `instrumentation_vocal`, `mood`, `rhythm`, `harmony_melody`, `structure_energy`, and `production_texture`; values are lists of rubric strings. Gold rubrics are saved under `evaluation_only/` and are not used to generate or select candidates.
+The [MuRA-Bench JSONL file](https://mirareview.github.io/data/benchmark.jsonl) contains the matching `id`, `prompt`, `is_instrumental`, `groundtruth`, `base_groundtruth`, `reference_groundtruth`, and `dimensions`. The seven dimension keys are `style`, `instrumentation_vocal`, `mood`, `rhythm`, `harmony_melody`, `structure_energy`, and `production_texture`; values are lists of rubric strings. Gold rubrics are saved under `evaluation_only/` and are not used to generate or select candidates.
 
 Optional `--subset /path/to/ids.json` accepts `{"items": ["id1", "id2"]}`. Optional `--frozen-tools /path/to/tools` accepts per-ID directories containing `prompt_tool_trace.json` and `requirements_structured.json`, enabling fixed tool evidence and online requirements.
 
